@@ -305,23 +305,23 @@ int get_table_id (string pathname) {
 
 → Insert 1 to 1,000,000
 
-![image](https://user-images.githubusercontent.com/48302757/97677092-10f85b00-1ad5-11eb-96b5-d4b6830aba66.png)
+![image](https://user-images.githubusercontent.com/48302757/97677088-0f2e9780-1ad5-11eb-9bab-5d8e232a412a.png)
 
 **Delete (Buffer On / Buffer Off)**
 
 → Delete 101 to 999,900
 
-![image](https://user-images.githubusercontent.com/48302757/97677088-0f2e9780-1ad5-11eb-9bab-5d8e232a412a.png)
+![image](https://user-images.githubusercontent.com/48302757/97677092-10f85b00-1ad5-11eb-96b5-d4b6830aba66.png)
 
 Find (Buffer On / Buffer Off)
 
 → Find 999,001
 
-![image](https://user-images.githubusercontent.com/48302757/97677103-15247880-1ad5-11eb-94f4-ce77050ca475.png)
+![image](https://user-images.githubusercontent.com/48302757/97677097-12c21e80-1ad5-11eb-9a64-432847487919.png)
 
 # Buffer Summary
 
-![image](https://user-images.githubusercontent.com/48302757/97677097-12c21e80-1ad5-11eb-9a64-432847487919.png)
+![image](https://user-images.githubusercontent.com/48302757/97677103-15247880-1ad5-11eb-94f4-ce77050ca475.png)
 
 # Layered Architecture
 
