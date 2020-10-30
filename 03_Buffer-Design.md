@@ -313,7 +313,7 @@ int get_table_id (string pathname) {
 
 ![image](https://user-images.githubusercontent.com/48302757/97677092-10f85b00-1ad5-11eb-96b5-d4b6830aba66.png)
 
-Find (Buffer On / Buffer Off)
+**Find (Buffer On / Buffer Off)**
 
 → Find 999,001
 
