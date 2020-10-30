@@ -23,7 +23,7 @@ If there is no record having the value, `find` function returns NULL else it ret
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed37e4c7-2242-49af-99db-8bfce2b4895c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed37e4c7-2242-49af-99db-8bfce2b4895c/Untitled.png)
+![image](https://user-images.githubusercontent.com/48302757/97675611-f8874100-1ad2-11eb-9f2f-c900dd8b1c04.png)
 
 ### Case 2 : Insert to empty tree
 
@@ -37,7 +37,7 @@ In `start_new_tree` function, it makes leaf node by `make_leaf` and `make_node` 
 
 Summary for call path in this case.
 
-![스크린샷_2020-09-30_오후_4.33.39](uploads/bcaa0d3ebd21dfc57223b851839f8ae0/스크린샷_2020-09-30_오후_4.33.39.png)
+![image](https://user-images.githubusercontent.com/48302757/97675815-12288880-1ad3-11eb-9784-b1784ef85ea2.png)
 
 ### Case 3 : Insert into leaf node which has room for key and pointer
 
@@ -55,7 +55,7 @@ Node's num_keys is less than order - 1 means there is room for new record. So, j
 
 Summary for call path in this case.
 
-![스크린샷_2020-09-30_오후_5.38.44](uploads/4343c83fe128f31e3c78f6d9560ac55e/스크린샷_2020-09-30_오후_5.38.44.png)
+![image](https://user-images.githubusercontent.com/48302757/97675861-266c8580-1ad3-11eb-8b06-986ab67f084e.png)
 
 ### Case 4 : Insert into leaf node which has no room for key and pointer
 
@@ -79,7 +79,7 @@ After split into two nodes, to add new node's key to parent node, call `insert_i
 
 Summary for call path until now.
 
-![스크린샷_2020-09-30_오후_6.12.54](uploads/9c403c9749b6240905aebcf6e9ee590f/스크린샷_2020-09-30_오후_6.12.54.png)
+![image](https://user-images.githubusercontent.com/48302757/97675864-28cedf80-1ad3-11eb-83e1-db8b734b1317.png)
 
 In Case 4, there are 3 different cases.
 
@@ -89,7 +89,7 @@ It means that tree needs new root. So, make a new root, insert new node's key in
 
 Summary for call path in this case.
 
-![스크린샷_2020-09-30_오후_6.27.36](uploads/51963ae0e39b606f9ee220452f0a8237/스크린샷_2020-09-30_오후_6.27.36.png)
+![image](https://user-images.githubusercontent.com/48302757/97675866-2b313980-1ad3-11eb-8908-6f01549652b5.png)
 
 ### Case 4 - 2 : Node has parent that has room for a new key
 
@@ -99,7 +99,7 @@ Parent's num_keys is less than order - 1 means there is room for new key. So, in
 
 Summary for call path in this case.
 
-![스크린샷_2020-09-30_오후_6.40.00](uploads/4ef78fbac5077a0ec60b0c99af6496cd/스크린샷_2020-09-30_오후_6.40.00.png)
+![image](https://user-images.githubusercontent.com/48302757/97675868-2c626680-1ad3-11eb-8f1c-ce5a39805a3a.png)
 
 ### Case 4 - 3 : Node has parent that has no room for a new key
 
@@ -111,7 +111,7 @@ In this case, we need recursive function call between `insert_into_parent` and `
 
 Summary for call path in this case.
 
-![스크린샷_2020-09-30_오후_7.04.49](uploads/66c9c8acab24f34533a49d675b5f5ea1/스크린샷_2020-09-30_오후_7.04.49.png)
+![image](https://user-images.githubusercontent.com/48302757/97675873-2d939380-1ad3-11eb-85db-396140549479.png)
 
 ## Deletion
 
@@ -129,7 +129,7 @@ node * destroy_tree(node * root) {...}
 
 Summary for call path in this case.
 
-![스크린샷_2020-09-30_오후_11.36.20](uploads/f863add22b954b08e43beffb00f0f7fc/스크린샷_2020-09-30_오후_11.36.20.png)
+![image](https://user-images.githubusercontent.com/48302757/97675878-2f5d5700-1ad3-11eb-9f1f-4c67a7f5d659.png)
 
 ### 2. Deletion starts with `delete` function
 
@@ -139,7 +139,7 @@ Remove record by `remove_entry_from_node` function.
 
 Summary for call path until now.
 
-![스크린샷_2020-10-01_오전_12.03.33](uploads/135ffb009a94e130f9f63cb6db7a3897/스크린샷_2020-10-01_오전_12.03.33.png)
+![image](https://user-images.githubusercontent.com/48302757/97675885-31271a80-1ad3-11eb-8eb4-8c31fd63fc4c.png)
 
 ### Case 1 : Record is in root
 
@@ -147,7 +147,7 @@ Because it is root, we don't have to modify structure. Just call `adjust_root` f
 
 Summary for call path in this case.
 
-![스크린샷_2020-10-01_오전_12.11.05](uploads/1d7f1152f56de35c4bc7b9318358d09f/스크린샷_2020-10-01_오전_12.11.05.png)
+![image](https://user-images.githubusercontent.com/48302757/97675890-32584780-1ad3-11eb-86f9-441dba3a4ec7.png)
 
 ### Case 2 : Node's num_keys is equal or more than min_keys
 
@@ -155,7 +155,7 @@ min_keys is the value that limits the minimum value of num_keys in node. It is d
 
 Summary for call path in this case.
 
-![스크린샷_2020-10-01_오전_12.42.50](uploads/ced7e1acc82340250bd345927edc26f3/스크린샷_2020-10-01_오전_12.42.50.png)
+![image](https://user-images.githubusercontent.com/48302757/97675894-34baa180-1ad3-11eb-9b05-56cd824f3a6c.png)
 
 ### Case 3 : Node's num_keys is less than min_keys
 
@@ -173,11 +173,11 @@ Summary for call path in this case.
 
 - Ends with Case 1
 
-![스크린샷_2020-10-01_오전_1.37.50](uploads/b830443f9b15ce203cbf934b37882d34/스크린샷_2020-10-01_오전_1.37.50.png)
+![image](https://user-images.githubusercontent.com/48302757/97675902-371cfb80-1ad3-11eb-9ad7-2bb8805ce48c.png)
 
 - Ends with Case 2
 
-![스크린샷_2020-10-01_오전_1.32.12](uploads/d978349b3bafa9d73e424045cbee6c21/스크린샷_2020-10-01_오전_1.32.12.png)
+![image](https://user-images.githubusercontent.com/48302757/97675907-38e6bf00-1ad3-11eb-9c78-a3906a87192b.png)
 
 ### Case 3 - 2 : `redistribute_nodes`
 
@@ -185,7 +185,7 @@ If sum of neighbor node and me is equal or more than capacity, do the split by `
 
 Summary for call path in this case.
 
-![스크린샷_2020-10-01_오후_1.49.15](uploads/cccae53bb8b1bc11fd7eabdc80293aac/스크린샷_2020-10-01_오후_1.49.15.png)
+![image](https://user-images.githubusercontent.com/48302757/97675915-3a17ec00-1ad3-11eb-83cf-89bdb89a2480.png)
 
 ### Case 3 - 3 : `coalesce_nodes` (recursion)
 
@@ -200,7 +200,7 @@ This case is terminated by 1, 2, 3 and be recursive by 4.
 
 Summary for call path in this case.
 
-![스크린샷_2020-10-01_오후_2.09.00](uploads/f678d4306d4a5c30a4791d00f4d3012e/스크린샷_2020-10-01_오후_2.09.00.png)
+![image](https://user-images.githubusercontent.com/48302757/97675921-3be1af80-1ad3-11eb-9992-d1f5a74677fc.png)
 
 # Detailed Flow
 
