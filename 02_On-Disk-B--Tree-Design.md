@@ -20,11 +20,11 @@ All page sizes are 4096 bytes. 4 kinds of pages.
 
 ### 2. Free Page
 
-![image](https://user-images.githubusercontent.com/48302757/97676542-2751e700-1ad4-11eb-9b46-7d49e0d74e53.png)
+![image](https://user-images.githubusercontent.com/48302757/97676533-25882380-1ad4-11eb-8559-455f81890581.png)
 
 ### 3. Internal Page
 
-![image](https://user-images.githubusercontent.com/48302757/97676533-25882380-1ad4-11eb-8559-455f81890581.png)
+![image](https://user-images.githubusercontent.com/48302757/97676542-2751e700-1ad4-11eb-9b46-7d49e0d74e53.png)
 
 ### 4. Leaf Page
 
