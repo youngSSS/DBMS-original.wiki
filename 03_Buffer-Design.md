@@ -6,7 +6,7 @@
 
 ### 2. Buffer
 
-![image](https://user-images.githubusercontent.com/48302757/97677050-fde58b00-1ad4-11eb-8d91-f13fa0584f73.png)
+![image](https://user-images.githubusercontent.com/48302757/97677041-f9b96d80-1ad4-11eb-8ac3-b8ae868b70fa.png)
 
 # Buffer Implementation
 
@@ -46,7 +46,7 @@ typedef struct buffer_t {
 
 frame number is obtained by hash_table[table_id][pagenum]
 
-![image](https://user-images.githubusercontent.com/48302757/97677041-f9b96d80-1ad4-11eb-8ac3-b8ae868b70fa.png)
+![image](https://user-images.githubusercontent.com/48302757/97677050-fde58b00-1ad4-11eb-8d91-f13fa0584f73.png)
 
 # Buffer Manager
 
