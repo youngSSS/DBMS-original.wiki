@@ -23,7 +23,7 @@ If there is no record having the value, `find` function returns NULL else it ret
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed37e4c7-2242-49af-99db-8bfce2b4895c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed37e4c7-2242-49af-99db-8bfce2b4895c/Untitled.png)
+![스크린샷_2020-09-30_오후_4.23.37](uploads/0f16835d82cdde3d3d58493097f48dab/스크린샷_2020-09-30_오후_4.23.37.png)
 
 ### Case 2 : Insert to empty tree
 
@@ -37,7 +37,7 @@ In `start_new_tree` function, it makes leaf node by `make_leaf` and `make_node` 
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/759b2f0d-0c4f-4ddc-8eb7-c1d192acea35/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/759b2f0d-0c4f-4ddc-8eb7-c1d192acea35/Untitled.png)
+![스크린샷_2020-09-30_오후_4.33.39](uploads/bcaa0d3ebd21dfc57223b851839f8ae0/스크린샷_2020-09-30_오후_4.33.39.png)
 
 ### Case 3 : Insert into leaf node which has room for key and pointer
 
@@ -55,7 +55,7 @@ Node's num_keys is less than order - 1 means there is room for new record. So, j
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61697d34-197d-44fb-9796-cc1842e40582/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/61697d34-197d-44fb-9796-cc1842e40582/Untitled.png)
+![스크린샷_2020-09-30_오후_5.38.44](uploads/4343c83fe128f31e3c78f6d9560ac55e/스크린샷_2020-09-30_오후_5.38.44.png)
 
 ### Case 4 : Insert into leaf node which has no room for key and pointer
 
@@ -79,7 +79,7 @@ After split into two nodes, to add new node's key to parent node, call `insert_i
 
 Summary for call path until now.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9588c28c-d331-4ea2-93cb-d2ac480695bd/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/9588c28c-d331-4ea2-93cb-d2ac480695bd/Untitled.png)
+![스크린샷_2020-09-30_오후_6.12.54](uploads/9c403c9749b6240905aebcf6e9ee590f/스크린샷_2020-09-30_오후_6.12.54.png)
 
 In Case 4, there are 3 different cases.
 
@@ -89,7 +89,7 @@ It means that tree needs new root. So, make a new root, insert new node's key in
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2e5941c7-ca68-4a5b-9f9d-61a6b2b4b521/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/2e5941c7-ca68-4a5b-9f9d-61a6b2b4b521/Untitled.png)
+![스크린샷_2020-09-30_오후_6.27.36](uploads/51963ae0e39b606f9ee220452f0a8237/스크린샷_2020-09-30_오후_6.27.36.png)
 
 ### Case 4 - 2 : Node has parent that has room for a new key
 
@@ -99,7 +99,7 @@ Parent's num_keys is less than order - 1 means there is room for new key. So, in
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0a0b3b5a-6ca5-4ff4-8056-2c4dbdfeff07/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/0a0b3b5a-6ca5-4ff4-8056-2c4dbdfeff07/Untitled.png)
+![스크린샷_2020-09-30_오후_6.40.00](uploads/4ef78fbac5077a0ec60b0c99af6496cd/스크린샷_2020-09-30_오후_6.40.00.png)
 
 ### Case 4 - 3 : Node has parent that has no room for a new key
 
@@ -111,7 +111,7 @@ In this case, we need recursive function call between `insert_into_parent` and `
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/77e856d2-22f5-4c51-b6c9-9b3f7b8d9bc3/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/77e856d2-22f5-4c51-b6c9-9b3f7b8d9bc3/Untitled.png)
+![스크린샷_2020-09-30_오후_7.04.49](uploads/66c9c8acab24f34533a49d675b5f5ea1/스크린샷_2020-09-30_오후_7.04.49.png)
 
 ## Deletion
 
@@ -129,7 +129,7 @@ node * destroy_tree(node * root) {...}
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4ba22f36-dcb3-41b4-b2c5-fcb3e498e1d6/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/4ba22f36-dcb3-41b4-b2c5-fcb3e498e1d6/Untitled.png)
+![스크린샷_2020-09-30_오후_11.36.20](uploads/f863add22b954b08e43beffb00f0f7fc/스크린샷_2020-09-30_오후_11.36.20.png)
 
 ### 2. Deletion starts with `delete` function
 
@@ -139,7 +139,7 @@ Remove record by `remove_entry_from_node` function.
 
 Summary for call path until now.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fc05f17c-504f-4d46-b6f0-a3563c546af7/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fc05f17c-504f-4d46-b6f0-a3563c546af7/Untitled.png)
+![스크린샷_2020-10-01_오전_12.03.33](uploads/135ffb009a94e130f9f63cb6db7a3897/스크린샷_2020-10-01_오전_12.03.33.png)
 
 ### Case 1 : Record is in root
 
@@ -147,7 +147,7 @@ Because it is root, we don't have to modify structure. Just call `adjust_root` f
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a88bf96e-81b5-49a3-a290-806ae14c7406/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a88bf96e-81b5-49a3-a290-806ae14c7406/Untitled.png)
+![스크린샷_2020-10-01_오전_12.11.05](uploads/1d7f1152f56de35c4bc7b9318358d09f/스크린샷_2020-10-01_오전_12.11.05.png)
 
 ### Case 2 : Node's num_keys is equal or more than min_keys
 
@@ -155,7 +155,7 @@ min_keys is the value that limits the minimum value of num_keys in node. It is d
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fb3bc5b7-4dad-46aa-baf0-a411b57cf192/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/fb3bc5b7-4dad-46aa-baf0-a411b57cf192/Untitled.png)
+![스크린샷_2020-10-01_오전_12.42.50](uploads/ced7e1acc82340250bd345927edc26f3/스크린샷_2020-10-01_오전_12.42.50.png)
 
 ### Case 3 : Node's num_keys is less than min_keys
 
@@ -167,17 +167,17 @@ Assume that just one `coalesce_nodes` function call can modify tree well.
 
 If sum of neighbor node and me is less than capacity, do the merge by `coalesce_nodes` function. We should delete node which key is deleted from, because its  all keys move to neighbor node, there is no keys. This can be dealt by `delete_entry` function.
 
-In `delete_entry` function, deletion will be end with Case 1 or 2.
+In `delete_entry` function, deletion will end with Case 1 or 2.
 
 Summary for call path in this case.
 
 - Ends with Case 1
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6146086-d3e2-4e3d-8733-161cd43d28f3/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/a6146086-d3e2-4e3d-8733-161cd43d28f3/Untitled.png)
+![스크린샷_2020-10-01_오전_1.37.50](uploads/b830443f9b15ce203cbf934b37882d34/스크린샷_2020-10-01_오전_1.37.50.png)
 
 - Ends with Case 2
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e337736a-9f51-486c-b4f1-f357bba7098a/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/e337736a-9f51-486c-b4f1-f357bba7098a/Untitled.png)
+![스크린샷_2020-10-01_오전_1.32.12](uploads/d978349b3bafa9d73e424045cbee6c21/스크린샷_2020-10-01_오전_1.32.12.png)
 
 ### Case 3 - 2 : `redistribute_nodes`
 
@@ -185,7 +185,7 @@ If sum of neighbor node and me is equal or more than capacity, do the split by `
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/07651d66-75bc-4647-b499-f46e8a43e93c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/07651d66-75bc-4647-b499-f46e8a43e93c/Untitled.png)
+![스크린샷_2020-10-01_오후_1.49.15](uploads/cccae53bb8b1bc11fd7eabdc80293aac/스크린샷_2020-10-01_오후_1.49.15.png)
 
 ### Case 3 - 3 : `coalesce_nodes` (recursion)
 
@@ -200,7 +200,7 @@ This case is terminated by 1, 2, 3 and be recursive by 4.
 
 Summary for call path in this case.
 
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c5704b63-6344-416d-8c4b-c312ed747f87/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/c5704b63-6344-416d-8c4b-c312ed747f87/Untitled.png)
+![스크린샷_2020-10-01_오후_2.09.00](uploads/f678d4306d4a5c30a4791d00f4d3012e/스크린샷_2020-10-01_오후_2.09.00.png)
 
 # Detailed Flow
 
