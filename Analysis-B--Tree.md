@@ -23,7 +23,7 @@ If there is no record having the value, `find` function returns NULL else it ret
 
 Summary for call path in this case.
 
-![스크린샷_2020-09-30_오후_4.23.37](uploads/0f16835d82cdde3d3d58493097f48dab/스크린샷_2020-09-30_오후_4.23.37.png)
+![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed37e4c7-2242-49af-99db-8bfce2b4895c/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/ed37e4c7-2242-49af-99db-8bfce2b4895c/Untitled.png)
 
 ### Case 2 : Insert to empty tree
 
